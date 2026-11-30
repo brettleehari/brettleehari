@@ -2,7 +2,7 @@
 
 I build AI systems for places where a wrong answer is expensive, and I care most about how we measure whether they can be trusted.
 
-I started in QA in 2008 and have kept the same habit since: find the system-level levers that reduce variance in the output. I am a Sr Product Manager for AI & API at 1FINITY for 16 years (a Fujitsu company) working with R&D teams, most of that work is proprietary. I started my Opensource Journey in Github with 116 contribution in 2017, from then on worked on various domains solving problems in the open. Currently obsessed with on language models and agents safety.
+I started in QA in 2008 and have kept the same habit since: find the system-level levers that reduce variance in the output. I am a Sr Product Manager for AI & API at 1FINITY for 16 years (a Fujitsu company) working with R&D teams, most of that work is proprietary. I started my Opensource Journey in Github with 116 contribution in 2017, from then on worked on various domains solving problems in the open. Currently obsessed with language models and agents safety.
 
 #### What I work on
 
