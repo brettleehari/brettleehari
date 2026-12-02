@@ -22,6 +22,11 @@ I also contribute to NITA (NEST Interactive Toy Arena), an AI toy safety testing
 
 My public history has a quiet stretch in the middle, because the work in those years was inside the company.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" alt="Public GitHub contributions per day from 2017 to 2026, drawn as a 3D chart with one band per year. 2017 and 2024 to 2026 are active; 2018 to 2020 are empty." width="100%">
+</picture>
+
 - **2017.** Part of the team that open-sourced [Warrior Framework](https://github.com/warriorframework/warriorframework), a Python test automation framework, with [10 merged pull requests](https://github.com/warriorframework/warriorframework/pulls?q=is%3Apr+author%3Abrettleehari+is%3Amerged) of my own.
 - **2018 to 2024.** Built an internal developer platform at Fujitsu Network Communications for 250+ developers, and the metrics behind it (TAQI, DDF, Merge Conflict Coefficient). The code is proprietary. The public traces are an [InfluxDays 2021 talk demo](https://github.com/pitchdarkdata/InfluxDays2021_Demo) and the paper [The Hidden Cost of Early Branching](https://www.researchgate.net/publication/391274585_The_Hidden_Cost_of_Early_Branching_A_Quantitative_Model_of_Complexity_Effort_and_Risk_in_Parallel_Development).
 - **2024.** A merged fix to the Bitbucket loader in [LlamaIndex (#15311)](https://github.com/run-llama/llama_index/pull/15311), after reporting the bug.
