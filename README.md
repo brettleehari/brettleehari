@@ -2,7 +2,7 @@
 
 I build AI systems for places where a wrong answer is expensive, and I care most about how we measure whether they can be trusted.
 
-I started in QA in 2008 and have kept the same habit since: find the system-level levers that reduce variance in the output. Today I am a Sr Product Manager for AI & API at 1FINITY (a Fujitsu company), working with Fujitsu R&D teams since 2011. Currently obsessed with language model and agent safety.
+I started in QA in 2008 and have kept the same habit since: find the system-level levers that reduce variance in the output. Today I am a Sr Product Manager for AI & API at 1FINITY (a Fujitsu company), where I have worked with R&D teams for 16 years. Currently obsessed with language model and agent safety.
 
 #### Active in OSS since 2017
 
