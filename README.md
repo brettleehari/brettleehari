@@ -16,7 +16,7 @@ I started on GitHub with 110 contributions in 2017 and have been solving problem
 - **2017.** Part of the team that open-sourced [Warrior Framework](https://github.com/warriorframework/warriorframework), a Python test automation framework, with [10 merged pull requests](https://github.com/warriorframework/warriorframework/pulls?q=is%3Apr+author%3Abrettleehari+is%3Amerged) of my own.
 - **2018 to 2024.** Built an internal developer platform at Fujitsu Network Communications for 250+ developers, and the metrics behind it (TAQI, DDF, Merge Conflict Coefficient). The code is proprietary. The public traces are an [InfluxDays 2021 talk demo](https://github.com/pitchdarkdata/InfluxDays2021_Demo) and the paper [The Hidden Cost of Early Branching](https://www.researchgate.net/publication/391274585_The_Hidden_Cost_of_Early_Branching_A_Quantitative_Model_of_Complexity_Effort_and_Risk_in_Parallel_Development).
 - **2024.** A merged fix to the Bitbucket loader in [LlamaIndex (#15311)](https://github.com/run-llama/llama_index/pull/15311), after reporting the bug.
-- **2024 onwards.** The projects above.
+- **2024 onwards.** The projects below.
 
 Some of this was done from my second account, [@pitchdarkdata](https://github.com/pitchdarkdata), including the LlamaIndex fix, the InfluxDays demo and [Smart-review](https://github.com/pitchdarkdata/MVP1), an early code review analytics app.
 
